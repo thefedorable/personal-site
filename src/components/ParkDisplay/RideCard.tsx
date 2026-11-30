@@ -15,7 +15,7 @@ interface RideProps {
  * Component for displaying the ride info with an image.
  * @returns JSX for the ride display.
  */
-export default function RideCard({ ride, landID, parkID }: RideProps) {
+export default function RideCard({ ride }: RideProps) {
   /**
    * Get the ride time.
    * @returns The ride time as a string.
